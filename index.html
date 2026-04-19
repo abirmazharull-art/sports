@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SIMR — Sports Is My Religion</title>
+<link rel="icon" type="image/png" href="img/sr-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=Archivo:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="noise"></div>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <img src="img/sr-logo.png" alt="SIMR" class="loader-logo-img" />
+  <div class="loader-bar"><span></span></div>
+  <div class="loader-text">Sports Is My Religion</div>
+</div>
+
+<!-- Nav -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <img src="img/sr-logo.png" alt="SR" class="logo-img" />
+      <div class="logo-text">SPORTS IS MY<br><em>RELIGION</em></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" data-text="About">About</a></li>
+      <li><a href="#products" data-text="Shop">Shop</a></li>
+      <li><a href="#events" data-text="Events">Events</a></li>
+      <li><a href="#gallery" data-text="Gallery">Gallery</a></li>
+      <li><a href="#contact" data-text="Contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-glow"><span>Donate</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="drawer" id="drawer">
+  <div class="drawer-inner">
+    <a href="#about" class="drawer-link"><span>01</span>About</a>
+    <a href="#products" class="drawer-link"><span>02</span>Shop</a>
+    <a href="#events" class="drawer-link"><span>03</span>Events</a>
+    <a href="#gallery" class="drawer-link"><span>04</span>Gallery</a>
+    <a href="#contact" class="drawer-link"><span>05</span>Contact</a>
+    <div class="drawer-foot">
+      <a href="#" class="btn-primary lg full"><span>Donate Now</span></a>
+      <div class="drawer-socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+  </div>
+  <div class="hero-dots"></div>
+
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="dot"></span> EST. 2022
+        <span class="tag-sep"></span>
+        NON-PROFIT
+        <span class="tag-sep"></span>
+        ATL · ROTTERDAM
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line"><span>A <em>WAY OF</em></span></span>
+        <span class="line"><span>LIFE<i class="dot-end"></i></span></span>
+      </h1>
+
+      <p class="hero-sub">
+        Empowering young athletes through fitness, mental health and community — one game, one dream at a time.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#about" class="btn-primary">
+          <span>Discover our mission</span>
+          <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M13 5l7 7-7 7v-4H4v-6h9V5z"/></svg>
+        </a>
+        <a href="#events" class="btn-ghost">
+          <span class="play-icon">▶</span> Watch story
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <div class="meta-item">
+          <div class="avatars">
+            <span style="background-image:url('img/peace.jpg')"></span>
+            <span style="background-image:url('img/bball-never-stops.jpg')"></span>
+            <span style="background-image:url('img/duo-red.jpg')"></span>
+            <span class="avatar-plus">+</span>
+          </div>
+          <div>
+            <strong><em data-count="500">0</em> kids</strong>
+            <small>Reached globally</small>
+          </div>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <div class="rating">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <div>
+            <strong>4.9 / 5.0</strong>
+            <small>Community trust</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-photo main" style="background-image:url('img/hero-team.jpg')">
+        <div class="photo-tag"><span class="dot"></span> LIVE · OPEN RUN</div>
+        <div class="photo-location">
+          <svg viewBox="0 0 24 24" width="12" height="12"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+          Rotterdam NL
+        </div>
+        <div class="photo-corner tl"></div>
+        <div class="photo-corner tr"></div>
+        <div class="photo-corner bl"></div>
+        <div class="photo-corner br"></div>
+      </div>
+
+      <div class="hero-photo mini" style="background-image:url('img/duo-red.jpg')">
+        <div class="mini-label">COACH & PLAYER</div>
+      </div>
+
+      <div class="hero-chip chip-stat">
+        <span class="chip-num" data-count="25">0</span>
+        <span class="chip-label">Events<br>Hosted</span>
+      </div>
+
+      <div class="hero-chip chip-badge">
+        <svg viewBox="0 0 24 24" width="14" height="14"><path fill="currentColor" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <span>Since 2022</span>
+      </div>
+
+      <div class="hero-chip chip-play">
+        <span class="mini-play">▶</span>
+        <div>
+          <strong>Our story</strong>
+          <small>2 min · film</small>
+        </div>
+      </div>
+
+      <svg class="hero-arc" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <path id="arcPath" d="M 100,100 m -72,0 a 72,72 0 1,1 144,0 a 72,72 0 1,1 -144,0"/>
+        </defs>
+        <text font-family="Space Grotesk" font-size="11" letter-spacing="5" fill="currentColor" font-weight="600">
+          <textPath href="#arcPath">SPORTS · IS · MY · RELIGION · SIMR · SPORTS · IS · MY · RELIGION · </textPath>
+        </text>
+      </svg>
+
+      <div class="hero-award">
+        <div class="award-ico">🏆</div>
+        <div>
+          <strong>Community</strong>
+          <small>Award 2024</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>BASKETBALL</span><span>✦</span>
+      <span>COMMUNITY</span><span>✦</span>
+      <span>LEADERSHIP</span><span>✦</span>
+      <span>DREAMS</span><span>✦</span>
+      <span>MOVEMENT</span><span>✦</span>
+      <span>BASKETBALL</span><span>✦</span>
+      <span>COMMUNITY</span><span>✦</span>
+      <span>LEADERSHIP</span><span>✦</span>
+      <span>DREAMS</span><span>✦</span>
+      <span>MOVEMENT</span><span>✦</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="section-head">
+    <span class="eyebrow">// 01 — WHO WE ARE</span>
+    <h2 class="section-title">About <em>SIMR</em></h2>
+  </div>
+
+  <div class="about-grid">
+    <article class="glass-card" data-reveal>
+      <div class="card-head">
+        <div class="card-num">01 · SIMR</div>
+        <div class="card-icon">✦</div>
+      </div>
+      <h3>Who We Are</h3>
+      <p>Sports Is My Religion is a non-profit dedicated to promoting physical fitness, mental health, education and social well-being through sports. Founded in 2022, we're innovators in youth-based sports development.</p>
+      <div class="card-arrow">→</div>
+      <div class="card-glow"></div>
+    </article>
+
+    <article class="glass-card featured" data-reveal>
+      <div class="card-head">
+        <div class="card-num">02 · MISSION</div>
+        <div class="card-icon">◎</div>
+      </div>
+      <h3>Our Mission</h3>
+      <p>Provide young people the opportunity to participate in organized sports — regardless of their background or socioeconomic status — building self-esteem, confidence, and impact on community.</p>
+      <div class="card-arrow">→</div>
+      <div class="card-glow"></div>
+    </article>
+
+    <article class="glass-card" data-reveal>
+      <div class="card-head">
+        <div class="card-num">03 · VALUES</div>
+        <div class="card-icon">△</div>
+      </div>
+      <h3>Philosophy</h3>
+      <p>Teamwork first. The sport is the game, and we are all in it together. Every day, we work hard to bolster ourselves and each other — a donation engine for real community change.</p>
+      <div class="card-arrow">→</div>
+      <div class="card-glow"></div>
+    </article>
+  </div>
+
+  <div class="about-photo-strip">
+    <div class="photo" data-reveal style="background-image:url('img/team-lineup.jpg')">
+      <div class="photo-cap"><span>ANTWERP · 2023</span><strong>International Team</strong></div>
+    </div>
+    <div class="photo tall" data-reveal style="background-image:url('img/duo-red.jpg')">
+      <div class="photo-cap"><span>PLAYER · COACH</span><strong>Behind the Movement</strong></div>
+    </div>
+    <div class="photo" data-reveal style="background-image:url('img/bball-never-stops.jpg')">
+      <div class="photo-cap"><span>BASKETBALL NEVER STOPS</span><strong>Never Quit Spirit</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- RUNNING / JOIN US -->
+<section class="running">
+  <div class="running-bg">
+    <div class="running-word" data-parallax="0.3">RUNNING</div>
+    <div class="running-word ghost" data-parallax="-0.2">RUNNING</div>
+  </div>
+  <div class="running-content">
+    <span class="eyebrow">// JOIN US AND RUN</span>
+    <h2>UGA · GEORGIA BULLDOGS</h2>
+    <p>An inside look at our flagship event — young athletes, big dreams, real community.</p>
+    <div class="video-frame" data-reveal>
+      <img src="img/uga-field.jpg" alt="UGA Field" class="video-bg" />
+      <div class="video-overlay">
+        <div class="play-btn"><span></span></div>
+        <div class="video-label">PLAY HIGHLIGHT · UGA 07/13/23</div>
+      </div>
+      <div class="frame-corners">
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="running-stats">
+      <div class="running-stat"><strong>500+</strong><small>Athletes</small></div>
+      <div class="running-stat"><strong>12</strong><small>Partner Cities</small></div>
+      <div class="running-stat"><strong>25</strong><small>Events</small></div>
+      <div class="running-stat"><strong>4</strong><small>Countries</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="section-head">
+    <div class="head-row">
+      <div>
+        <span class="eyebrow">02 — SHOP THE MOVEMENT</span>
+        <h2 class="section-title">Featured <em>Drops</em></h2>
+      </div>
+      <p class="head-note">Every purchase fuels free access, gear and programming for young athletes who need it most.</p>
+    </div>
+  </div>
+
+  <div class="slider-top">
+    <div class="product-filters">
+      <button class="filter-chip active">All</button>
+      <button class="filter-chip">Essentials</button>
+      <button class="filter-chip">Olympics</button>
+      <button class="filter-chip">Limited</button>
+      <button class="filter-chip">Accessories</button>
+    </div>
+    <div class="slider-nav">
+      <button class="slider-btn prev" id="sliderPrev" aria-label="Previous">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="slider-btn next" id="sliderNext" aria-label="Next">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M9 18l6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="slider-viewport" id="sliderViewport">
+    <div class="slider-track">
+      <div class="product-card" data-reveal>
+        <span class="product-badge">BESTSELLER</span>
+        <button class="product-fav">♡</button>
+        <div class="product-image" style="background-image:url('img/tee-white.jpg')"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <div><h3>SIMR White Tee</h3><span class="tag">Essentials</span></div>
+            <span class="price">$35</span>
+          </div>
+          <div class="product-foot">
+            <div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+            <button class="shop-btn">Shop</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-reveal>
+        <button class="product-fav">♡</button>
+        <div class="product-image" style="background-image:url('img/tee-grey.jpg')"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <div><h3>SIMR Grey Tee</h3><span class="tag">Core</span></div>
+            <span class="price">$35</span>
+          </div>
+          <div class="product-foot">
+            <div class="sizes"><span>S</span><span>M</span><span>L</span></div>
+            <button class="shop-btn">Shop</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-reveal>
+        <span class="product-badge">NEW</span>
+        <button class="product-fav">♡</button>
+        <div class="product-image" style="background-image:url('img/tee-green.jpg')"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <div><h3>SIMR Green Tee</h3><span class="tag">New Drop</span></div>
+            <span class="price">$35</span>
+          </div>
+          <div class="product-foot">
+            <div class="sizes"><span>S</span><span>M</span><span>L</span></div>
+            <button class="shop-btn">Shop</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-reveal>
+        <span class="product-badge sale">SALE</span>
+        <button class="product-fav">♡</button>
+        <div class="product-image" style="background-image:url('img/tee-white-olympics.jpg')"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <div><h3>Olympics Fund</h3><span class="tag">Limited</span></div>
+            <span class="price">$40<s>$50</s></span>
+          </div>
+          <div class="product-foot">
+            <div class="sizes"><span>S</span><span>M</span><span>L</span></div>
+            <button class="shop-btn">Shop</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-reveal>
+        <span class="product-badge sale">SALE</span>
+        <button class="product-fav">♡</button>
+        <div class="product-image" style="background-image:url('img/tee-white-model-m.jpg')"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <div><h3>Paris 2024 — Men</h3><span class="tag">Limited</span></div>
+            <span class="price">$40<s>$50</s></span>
+          </div>
+          <div class="product-foot">
+            <div class="sizes"><span>S</span><span>M</span><span>L</span></div>
+            <button class="shop-btn">Shop</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-reveal>
+        <span class="product-badge sale">SALE</span>
+        <button class="product-fav">♡</button>
+        <div class="product-image" style="background-image:url('img/tee-white-model-w.jpg')"></div>
+        <div class="product-info">
+          <div class="product-top">
+            <div><h3>Paris 2024 — Women</h3><span class="tag">Edition</span></div>
+            <span class="price">$40<s>$50</s></span>
+          </div>
+          <div class="product-foot">
+            <div class="sizes"><span>S</span><span>M</span><span>L</span></div>
+            <button class="shop-btn">Shop</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slider-progress">
+    <div class="slider-progress-bar" id="sliderProgress"></div>
+  </div>
+</section>
+
+<!-- SUPPORT DREAMS -->
+<section class="support">
+  <div class="support-inner">
+    <div class="support-text" data-reveal>
+      <span class="eyebrow">03 — GIVE BACK</span>
+      <h2>Support Our <em>Dreams</em></h2>
+      <p>Your donation helps us fund access, gear and opportunity for young people across every background. Every dollar builds the next generation of athletes, leaders and dreamers.</p>
+      <div class="donate-tiers">
+        <div class="tier"><strong>$25</strong><small>Gear kit</small></div>
+        <div class="tier popular"><strong>$50</strong><small>Month access</small></div>
+        <div class="tier"><strong>$100</strong><small>Full season</small></div>
+      </div>
+      <a href="#" class="btn-primary lg">
+        <span>Donate Now</span>
+        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M13 5l7 7-7 7v-4H4v-6h9V5z"/></svg>
+      </a>
+      <div class="difference">
+        <span>AND MAKE A <em>DIFFERENCE</em></span>
+      </div>
+    </div>
+    <div class="support-visual" data-reveal>
+      <div class="support-photo-main" style="background-image:url('img/support-kid.jpg')"></div>
+      <div class="support-photo-sm" style="background-image:url('img/jerseys-1.jpg')"></div>
+      <div class="support-ring"></div>
+      <div class="support-ring r2"></div>
+      <div class="support-badge">
+        <span class="heart">❤</span>
+        <strong>100%</strong>
+        <small>Goes to kids</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events">
+  <div class="section-head">
+    <span class="eyebrow">// 04 — UPCOMING</span>
+    <h2 class="section-title"><em>Events</em> & Gatherings</h2>
+  </div>
+
+  <div class="events-wrap">
+    <div class="events-list">
+      <div class="event-row" data-reveal>
+        <div class="event-date"><span class="day">SEP</span><span class="num">24</span></div>
+        <div class="event-name">
+          <h3>Lollipops & Lego's Event</h3>
+          <p>Mother's Day event where we give gifts to moms & kids. Basketball practice + Q&A session.</p>
+        </div>
+        <div class="event-time">11:00 — 1:00 PM</div>
+        <div class="event-loc">Barrett Park, College Park, GA</div>
+        <div class="event-cta">→</div>
+      </div>
+
+      <div class="event-row" data-reveal>
+        <div class="event-date"><span class="day">SAT</span><span class="num">13</span></div>
+        <div class="event-name">
+          <h3>Lollipops & Lego's Event</h3>
+          <p>Community event: free gifts, basketball skills session, family connection.</p>
+        </div>
+        <div class="event-time">11:00 — 1:00 PM</div>
+        <div class="event-loc">Barrett Park, College Park, GA</div>
+        <div class="event-cta">→</div>
+      </div>
+
+      <div class="event-row" data-reveal>
+        <div class="event-date"><span class="day">WED</span><span class="num">21</span></div>
+        <div class="event-name">
+          <h3>Lollipops & Lego's (Housing Auth.)</h3>
+          <p>With the Housing Authority we're giving new basketballs & activities.</p>
+        </div>
+        <div class="event-time">4:00 — 6:00 PM</div>
+        <div class="event-loc">Main Street, College Park, GA</div>
+        <div class="event-cta">→</div>
+      </div>
+
+      <div class="event-row featured-event" data-reveal>
+        <div class="event-date"><span class="day">THU</span><span class="num">13</span></div>
+        <div class="event-name">
+          <h3>UGA (Georgia Bulldogs) Special Event</h3>
+          <p>Our non-profit initiative dedicated to making dreams come true in the realm of sports. We will visit the Georgia Bulldogs.</p>
+        </div>
+        <div class="event-time">10:00 AM</div>
+        <div class="event-loc">Athens, GA</div>
+        <div class="event-cta">→</div>
+      </div>
+
+      <div class="event-row" data-reveal>
+        <div class="event-date"><span class="day">SAT</span><span class="num">15</span></div>
+        <div class="event-name">
+          <h3>Open Run & Sports Is My Religion</h3>
+          <p>Invitational Open Run event in the Netherlands. Play where dreams live.</p>
+        </div>
+        <div class="event-time">ALL DAY</div>
+        <div class="event-loc">Rotterdam / College Park</div>
+        <div class="event-cta">→</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="events-foot">
+    <a href="#" class="more-events">View All Events <span>→</span></a>
+  </div>
+</section>
+
+<!-- SHOWCASE -->
+<section class="showcase">
+  <div class="showcase-content" data-reveal>
+    <span class="flag">🇧🇪 ANTWERP, BELGIUM</span>
+    <h2>International Showcase</h2>
+    <p class="date">December 11, 2023</p>
+    <p>An exceptional event presenting a valuable opportunity to promote basketball internationally. The showcase brings together talented basketball players from around the world.</p>
+    <a href="#" class="btn-outline">Continue Reading →</a>
+  </div>
+  <div class="showcase-visual">
+    <div class="showcase-photo" style="background-image:url('img/team-lineup.jpg')"></div>
+    <div class="showcase-photo sm" style="background-image:url('img/duo-red.jpg')"></div>
+    <div class="showcase-stamp">EST. 2023</div>
+  </div>
+</section>
+
+<!-- GALLERY / MOSAIC -->
+<section class="gallery" id="gallery">
+  <div class="section-head">
+    <span class="eyebrow">// 05 — THE MOMENTS</span>
+    <h2 class="section-title">Live <em>Feed</em></h2>
+  </div>
+
+  <div class="mosaic">
+    <div class="tile t1" data-reveal style="background-image:url('img/community.jpg')"><span class="tile-label">Community</span></div>
+    <div class="tile t2" data-reveal style="background-image:url('img/legos-1.jpg')"><span class="tile-label">Legos Event</span></div>
+    <div class="tile t3" data-reveal style="background-image:url('img/painting.jpg')"><span class="tile-label">Creative</span></div>
+    <div class="tile t4" data-reveal style="background-image:url('img/team-pinnies.jpg')"><span class="tile-label">Training</span></div>
+    <div class="tile t5" data-reveal style="background-image:url('img/hero-team.jpg')"><span class="tile-label">Game Day</span></div>
+    <div class="tile t6" data-reveal style="background-image:url('img/lane-1.png')"><span class="tile-huge">1</span></div>
+    <div class="tile t7" data-reveal style="background-image:url('img/peace.jpg')"><span class="tile-label">Joy</span></div>
+    <div class="tile t8" data-reveal style="background-image:url('img/run.jpg')"><span class="tile-huge red">RUN</span></div>
+    <div class="tile t9" data-reveal style="background-image:url('img/go.jpg')"><span class="tile-huge">GO</span></div>
+  </div>
+</section>
+
+<!-- COMING SOON -->
+<section class="coming">
+  <div class="section-head">
+    <span class="eyebrow">// 06 — IN THE WORKS</span>
+    <h2 class="section-title">Coming <em>Soon</em></h2>
+  </div>
+  <div class="coming-reveal" data-reveal>
+    <div class="coming-image" style="background-image:url('img/running-club.jpg')">
+      <div class="coming-overlay"></div>
+      <div class="coming-badge">IN DEVELOPMENT</div>
+      <div class="coming-info">
+        <h3>SIMR Running Club</h3>
+        <div class="progress"><span style="width:68%"></span></div>
+        <div class="meta"><span>68% FUNDED</span><strong>LAUNCH · Q3 2026</strong></div>
+      </div>
+    </div>
+    <div class="coming-image" style="background-image:url('img/track.jpg')">
+      <div class="coming-overlay"></div>
+      <div class="coming-badge">PHASE 2</div>
+      <div class="coming-info">
+        <h3>Community Track Facility</h3>
+        <div class="progress"><span style="width:32%"></span></div>
+        <div class="meta"><span>32% FUNDED</span><strong>LAUNCH · 2027</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-wrap" id="contact">
+<div class="contact">
+  <div class="contact-left" data-reveal>
+    <span class="eyebrow">// 07 — SAY HELLO</span>
+    <h2>We'd love to<br>hear from <em>you</em>.</h2>
+    <div class="social-row">
+      <a href="#" class="social-chip"><span>IG</span> Instagram</a>
+      <a href="#" class="social-chip"><span>FB</span> Facebook</a>
+      <a href="#" class="social-chip"><span>YT</span> YouTube</a>
+    </div>
+
+    <div class="subscribe">
+      <p class="sub-title">Join the movement</p>
+      <form class="sub-form" onsubmit="event.preventDefault()">
+        <input type="email" placeholder="your@email.com" />
+        <button type="submit">Sign Up →</button>
+      </form>
+    </div>
+  </div>
+
+  <form class="contact-form" data-reveal onsubmit="event.preventDefault()">
+    <div class="field">
+      <label>Name</label>
+      <input type="text" placeholder="Your name" />
+    </div>
+    <div class="field">
+      <label>Email</label>
+      <input type="email" placeholder="you@domain.com" />
+    </div>
+    <div class="field">
+      <label>Message</label>
+      <textarea rows="5" placeholder="Tell us your story..."></textarea>
+    </div>
+    <button type="submit" class="btn-primary lg full">
+      <span>Send Message</span>
+      <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg>
+    </button>
+  </form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-cta-row">
+    <div>
+      <h3>Ready to <em>join</em> the movement?</h3>
+      <p>Sign up for monthly event invites, product drops, and impact stories.</p>
+    </div>
+    <form class="sub-form" onsubmit="event.preventDefault()" style="min-width:320px">
+      <input type="email" placeholder="your@email.com" />
+      <button type="submit">Sign Up →</button>
+    </form>
+  </div>
+  <div class="footer-huge">SIMR</div>
+  <div class="footer-cols">
+    <div>
+      <img src="img/sr-logo.png" alt="SR" class="footer-logo" />
+      <p>A non-profit that believes sport builds people — and people build community.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul><li>About</li><li>Shop</li><li>Events</li><li>Gallery</li></ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul><li>Instagram</li><li>Facebook</li><li>YouTube</li><li>Contact</li></ul>
+    </div>
+    <div>
+      <h4>Support</h4>
+      <ul><li>Donate</li><li>Volunteer</li><li>Partner</li><li>Press</li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 SIMR — All Rights Reserved</span>
+    <span>Designed with passion · Built to inspire</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
